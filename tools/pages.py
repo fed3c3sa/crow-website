@@ -19,7 +19,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://crowllmwiki.com"
-HOME_MODIFIED = "2026-11-25"  # bump when the homepage changes
+HOME_MODIFIED = "2026-12-01"  # bump when the homepage changes
 OTHER_PAGES = {"/privacy/": "2026-11-14"}
 
 PEOPLE = {
