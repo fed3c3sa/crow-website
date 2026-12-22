@@ -309,7 +309,7 @@
           "name": "Can my AI agents use the wiki as memory?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes: Connect AI apps, in Crow's sidebar, connects Claude, Claude Code, ChatGPT and Codex in one click each (see AI apps). Any other MCP client (Cursor, VS Code…) can run the same local (stdio) server: Crow's own executable with the argument mcp. The wiki is also plain Markdown with an index in every folder, so an agent that reads files can use it directly."
+            "text": "Yes: Connect AI apps, in Crow's sidebar, connects Claude, Claude Code, ChatGPT and Codex in one click each; in the Mac App Store version you paste the command Crow shows (see AI apps). Any other MCP client (Cursor, VS Code…) can run the same local (stdio) server: Crow's own executable with the argument mcp. The wiki is also plain Markdown with an index in every folder, so an agent that reads files can use it directly."
           }
         },
         {
@@ -403,7 +403,7 @@
 <section class="hero" id="top">
   <canvas class="hero-field" aria-hidden="true"></canvas>
   <div class="hero-inner">
-    <a class="badge" href="#offline"><b>Crow <span data-crow-version>1.0.1</span></b> Runs offline, for free, with local models (beta)</a>
+    <a class="badge" href="#offline"><b>Crow <span data-crow-version>1.0.1</span></b> Runs offline, for free, with local models (beta, from GitHub)</a>
     <img class="crow-mark" src="assets/img/crow-mark.png" width="92" height="66" alt="Crow, a pixel-art crow">
     <h1>Build your second brain<br>in minutes</h1>
     <p class="lead">Turn your documents into a living wiki you can chat with.</p>
@@ -557,7 +557,7 @@
       <article class="tile tile-wide reveal" style="--c: var(--crow)">
         <div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/></svg></div>
         <h3>Is the memory of your AI apps</h3>
-        <p>One button connects Claude, Claude Code, ChatGPT or Codex: they look things up in your wiki, with its notes as sources, and keep what they learn in it. <a class="link-arrow" href="#ai-apps">How it works <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></p>
+        <p>One button connects Claude, Claude Code, ChatGPT or Codex (in the Mac App Store version, a command you paste): they look things up in your wiki, with its notes as sources, and keep what they learn in it. <a class="link-arrow" href="#ai-apps">How it works <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></p>
       </article>
       <article class="tile reveal" style="--c: var(--area-7)">
         <div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4"/><path d="m16.2 7.8 2.9-2.9"/><path d="M18 12h4"/><path d="m16.2 16.2 2.9 2.9"/><path d="M12 18v4"/><path d="m4.9 19.1 2.9-2.9"/><path d="M2 12h4"/><path d="m4.9 4.9 2.9 2.9"/></svg></div>
@@ -615,7 +615,7 @@
     <div class="head reveal">
       <span class="eyebrow" style="--dot: var(--crow)">Since Crow 0.1.4</span>
       <h2>Crow is the memory of your AI apps</h2>
-      <p>Press <b>Connect AI apps</b> in Crow's sidebar, then <b>Connect</b> next to the app. From then on the app can ask your wiki, read a note and keep what it learns: a decision, a fix that worked, a preference, filed by Crow like any other note.</p>
+      <p>Press <b>Connect AI apps</b> in Crow's sidebar, then <b>Connect</b> next to the app. From then on the app can ask your wiki, read a note and keep what it learns: a decision, a fix that worked, a preference, filed by Crow like any other note. In the Mac App Store version, Apple's sandbox keeps Crow out of other apps' settings, so the window shows the steps and the command to paste instead.</p>
     </div>
     <div class="apps">
       <article class="app reveal">
@@ -867,7 +867,7 @@ crow mcp</pre>
       <li class="reveal">Press <b>Connect</b>: <a href="https://openrouter.ai">OpenRouter</a> opens in your browser. Sign in (or make an account), press <b>Authorize</b>, and Crow gets a key of its own on your account, which you can give a credit limit or an expiry. Or, in the files from GitHub, choose <b>On this computer</b> (beta): one button downloads Crow's local models, and nothing is paid.</li>
       <li class="reveal"><b>Choose a model, check the cost, and start.</b> You can chat with the wiki while it grows.</li>
     </ol>
-    <p class="fine reveal" style="margin-top:14px">Already have an OpenRouter key? Crow also reads <code>OPENROUTER_API_KEY</code> from the environment, or from a <code>.env</code> file.</p>
+    <p class="fine reveal" style="margin-top:14px">Already have an OpenRouter key? Press <b>Use an API key instead</b> on the Connect screen and paste it. Crow from GitHub also reads <code>OPENROUTER_API_KEY</code> from the environment, or from a <code>.env</code> file.</p>
 
     <div class="grid grid-2" style="margin-top:48px">
       <div class="tile reveal">
@@ -1143,7 +1143,7 @@ print(answer.text, answer.citations)</pre>
       <details class="acc reveal"><summary>Can I use it with Obsidian?</summary><div class="acc-body"><p>Yes. The wiki is a folder of Markdown files with relative links and an <code>index.md</code> in every folder, so Obsidian opens it as a vault, graph view included. Settings → Library → <b>Show in Finder/Explorer</b> shows where it is. Crow doesn't need Obsidian.</p></div></details>
       <details class="acc reveal"><summary>Does Crow change, move or upload my files?</summary><div class="acc-body"><p>It never changes or moves them: Crow reads the folders you choose and keeps a copy of each document's text inside the wiki. Deleting a note, or resetting Crow, never touches your documents. To file a document, its text goes to the model you chose through OpenRouter, or to no one with local models (see Privacy, under <a href="#download">Download</a>).</p></div></details>
       <details class="acc reveal"><summary>Which AI models can I use? Can I run it offline or with Ollama?</summary><div class="acc-body"><p>On OpenRouter: DeepSeek V4.1 Flash (the default since Crow 1.0.1), Gemini 3.8 Flash, Claude Sonnet 5.5, or any other model, under Advanced settings; a small classifier model, Jev, decides where each document goes.</p><p>Offline, since Crow 1.0: choose <b>On this computer</b> on the Connect screen. One button downloads Crow's local model package (Ollama and three small open models: LFM3 1.7B, Tev1 0.8B and EmbeddingGemma 2; 2.6 to 4 GB depending on the system) into Crow's own folder; you install and configure nothing, and a copy of Ollama you already run is left alone. After the download Crow needs no internet connection, no account and no payment. It runs on any Mac, Windows or Linux computer: fast on Apple silicon or with a graphics card, slower on the processor alone. Local models are in beta: the notes are plainer than a cloud model's, so Crow first asks a few questions and creates the wiki's first folders from your answers. They are in the files from GitHub, not in the Mac App Store version.</p></div></details>
-      <details class="acc reveal"><summary>Can my AI agents use the wiki as memory?</summary><div class="acc-body"><p>Yes: <b>Connect AI apps</b>, in Crow's sidebar, connects Claude, Claude Code, ChatGPT and Codex in one click each (see <a href="#ai-apps">AI apps</a>). Any other MCP client (Cursor, VS Code…) can run the same local (stdio) server: Crow's own executable with the argument <code>mcp</code>. The wiki is also plain Markdown with an index in every folder, so an agent that reads files can use it directly.</p></div></details>
+      <details class="acc reveal"><summary>Can my AI agents use the wiki as memory?</summary><div class="acc-body"><p>Yes: <b>Connect AI apps</b>, in Crow's sidebar, connects Claude, Claude Code, ChatGPT and Codex in one click each; in the Mac App Store version you paste the command Crow shows (see <a href="#ai-apps">AI apps</a>). Any other MCP client (Cursor, VS Code…) can run the same local (stdio) server: Crow's own executable with the argument <code>mcp</code>. The wiki is also plain Markdown with an index in every folder, so an agent that reads files can use it directly.</p></div></details>
       <details class="acc reveal"><summary>How is Crow different from NotebookLM?</summary><div class="acc-body"><p>NotebookLM works on the sources you upload to it, notebook by notebook, in Google's cloud. Crow finds the documents on your computer by itself and writes one wiki of Markdown files that stays on your computer, which you can read, edit and keep, with the models you choose through OpenRouter, or with local models and no cloud at all.</p></div></details>
       <details class="acc reveal"><summary>What is Jev?</summary><div class="acc-body"><p>A typed classifier by TypeSafe AI. Given a text, it answers typed questions (pick one of these options; is this statement true?) with probabilities instead of prose. CROW asks it every filing and retrieval decision and keeps the LLM for writing. CROW does not depend on it: any classifier that returns those probabilities can take its place. The authors have no ties to TypeSafe AI.</p></div></details>
       <details class="acc reveal"><summary>Is Crow on the Mac App Store?</summary><div class="acc-body"><p>Yes: <a href="https://apps.apple.com/app/crow-llm-wiki/id6832580680">Crow: LLM Wiki</a>, free, for a Mac with Apple silicon (M1 or later) and macOS 12 or later. The App Store keeps it up to date. That version works with models on OpenRouter; for local models, or on an Intel Mac, use the <code>.dmg</code> files from GitHub, under <a href="#download">Download</a>.</p></div></details>
@@ -1234,7 +1234,7 @@ print(answer.text, answer.citations)</pre>
       <span>© 2026 Federico Cesarini, Marco Sassarini</span>
       <span>This site's brain is drawn by Crow's own code. <a href="https://github.com/fed3c3sa/crow-website">Source of this site</a></span>
     </div>
-    <p class="footer-legal">Apple, the Apple logo and Mac are trademarks of Apple Inc., registered in the U.S. and other countries. Mac App Store is a service mark of Apple Inc.</p>
+    <p class="footer-legal">Apple, the Apple logo, App Store, Finder, Mac, macOS and Touch ID are trademarks of Apple Inc., registered in the U.S. and other countries.</p>
   </div>
 </footer>
 </body>

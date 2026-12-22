@@ -26,8 +26,8 @@ Fonts:
 
 assets/img/mac-app-store-badge.svg is Apple's "Download on the Mac App Store" badge, unmodified, from Apple's App
 Store marketing tools, used under Apple's App Store marketing guidelines to link to Crow on the Mac App Store. Apple,
-the Apple logo and Mac are trademarks of Apple Inc., registered in the U.S. and other countries. Mac App Store is a
-service mark of Apple Inc.
+the Apple logo, App Store, Finder, Mac, macOS and Touch ID are trademarks of Apple Inc., registered in the U.S. and
+other countries.
 
 Logos of third-party apps (assets/img/claude.svg, claude-code.png, openai.png) belong to their owners and are shown
 only to name the apps Crow connects to, as the Crow app does.
