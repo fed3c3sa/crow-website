@@ -114,10 +114,14 @@
         "price": "0",
         "priceCurrency": "USD"
       },
-      "downloadUrl": "https://github.com/crow-hq/crow-desktop/releases/latest",
+      "downloadUrl": [
+        "https://apps.apple.com/app/crow-llm-wiki/id6832580680",
+        "https://github.com/crow-hq/crow-desktop/releases/latest"
+      ],
       "codeRepository": "https://github.com/crow-hq/crow-desktop",
       "sameAs": [
-        "https://github.com/crow-hq/crow-desktop"
+        "https://github.com/crow-hq/crow-desktop",
+        "https://apps.apple.com/us/app/crow-llm-wiki/id6832580680"
       ],
       "image": "https://crowllmwiki.com/assets/img/og.jpg",
       "author": [
@@ -218,7 +222,7 @@
       "mainEntity": {
         "@id": "https://crowllmwiki.com/#crow"
       },
-      "dateModified": "2026-12-01",
+      "dateModified": "2026-12-22",
       "inLanguage": "en",
       "primaryImageOfPage": "https://crowllmwiki.com/assets/img/og.jpg",
       "video": {
@@ -297,7 +301,7 @@
           "name": "Which AI models can I use? Can I run it offline or with Ollama?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "On OpenRouter: DeepSeek V4.1 Flash (the default since Crow 1.0.1), Gemini 3.8 Flash, Claude Sonnet 5.5, or any other model, under Advanced settings; a small classifier model, Jev, decides where each document goes. Offline, since Crow 1.0: choose On this computer on the Connect screen. One button downloads Crow's local model package (Ollama and three small open models: LFM3 1.7B, Tev1 0.8B and EmbeddingGemma 2; 2.6 to 4 GB depending on the system) into Crow's own folder; you install and configure nothing, and a copy of Ollama you already run is left alone. After the download Crow needs no internet connection, no account and no payment. It runs on any Mac, Windows or Linux computer: fast on Apple silicon or with a graphics card, slower on the processor alone. Local models are in beta: the notes are plainer than a cloud model's, so Crow first asks a few questions and creates the wiki's first folders from your answers."
+            "text": "On OpenRouter: DeepSeek V4.1 Flash (the default since Crow 1.0.1), Gemini 3.8 Flash, Claude Sonnet 5.5, or any other model, under Advanced settings; a small classifier model, Jev, decides where each document goes. Offline, since Crow 1.0: choose On this computer on the Connect screen. One button downloads Crow's local model package (Ollama and three small open models: LFM3 1.7B, Tev1 0.8B and EmbeddingGemma 2; 2.6 to 4 GB depending on the system) into Crow's own folder; you install and configure nothing, and a copy of Ollama you already run is left alone. After the download Crow needs no internet connection, no account and no payment. It runs on any Mac, Windows or Linux computer: fast on Apple silicon or with a graphics card, slower on the processor alone. Local models are in beta: the notes are plainer than a cloud model's, so Crow first asks a few questions and creates the wiki's first folders from your answers. They are in the files from GitHub, not in the Mac App Store version."
           }
         },
         {
@@ -326,10 +330,18 @@
         },
         {
           "@type": "Question",
+          "name": "Is Crow on the Mac App Store?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes: Crow: LLM Wiki, free, for a Mac with Apple silicon (M1 or later) and macOS 12 or later. The App Store keeps it up to date. That version works with models on OpenRouter; for local models, or on an Intel Mac, use the .dmg files from GitHub, under Download."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Why does my Mac or PC say Crow can't be verified?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Because Crow's installers are not signed with a paid Apple or Microsoft developer certificate yet. The warning is expected; Install Crow shows how to open it."
+            "text": "Because Crow's installers on GitHub are not signed with a paid Apple or Microsoft developer certificate yet. The warning is expected; Install Crow shows how to open it. Crow from the Mac App Store opens without it."
           }
         },
         {
@@ -396,7 +408,8 @@
     <h1>Build your second brain<br>in minutes</h1>
     <p class="lead">Turn your documents into a living wiki you can chat with.</p>
     <div class="hero-cta">
-      <a class="btn btn-cta btn-lg" href="https://github.com/crow-hq/crow-desktop/releases/download/v1.0.1/Crow_1.0.1_aarch64.dmg" data-dl="mac-arm" data-dl-primary>
+      <a class="mas" href="https://apps.apple.com/app/crow-llm-wiki/id6832580680" data-store><img src="assets/img/mac-app-store-badge.svg" width="219" height="56" alt="Download on the Mac App Store"></a>
+      <a class="btn btn-cta btn-lg" href="https://github.com/crow-hq/crow-desktop/releases/download/v1.0.1/Crow_1.0.1_aarch64.dmg" data-dl="mac-arm" data-dl-primary data-direct hidden>
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="m7 10 5 5 5-5"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/></svg>
         <span data-dl-label>Download for macOS</span>
       </a>
@@ -406,7 +419,8 @@
         <span class="gh-stars"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.94 5.96 6.58.96-4.76 4.64 1.12 6.55L12 17.52l-5.88 3.09 1.12-6.55L2.48 9.42l6.58-.96Z"/></svg><span data-stars>351</span></span>
       </a>
     </div>
-    <p class="dl-note"><span data-dl-note>Apple silicon</span> · Crow <span data-crow-version>1.0.1</span> · free and open source · <a href="#download">macOS, Windows and Linux</a></p>
+    <p class="dl-note" data-store>Free, for Macs with Apple silicon · or <a href="https://github.com/crow-hq/crow-desktop/releases/download/v1.0.1/Crow_1.0.1_aarch64.dmg" data-dl="mac-arm">the .dmg from GitHub</a>, with local models · <a href="#download">Windows and Linux</a></p>
+    <p class="dl-note" data-direct hidden><span data-dl-note>Apple silicon</span> · Crow <span data-crow-version>1.0.1</span> · free and open source · <a href="#download">macOS, Windows and Linux</a></p>
     <p class="byline">Made by <a href="#team">Federico Cesarini</a> and <a href="#team">Marco Sassarini</a></p>
   </div>
 </section>
@@ -538,7 +552,7 @@
       <article class="tile reveal" id="offline" style="--c: var(--area-8)">
         <div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"/></svg></div>
         <h3>Works with any model, or offline</h3>
-        <p>DeepSeek, Gemini, Claude or any model on <a href="https://openrouter.ai">OpenRouter</a>, through your own account: Crow pauses at your spending limit and continues where it stopped after a restart. Or choose <b>On this computer</b> (beta): one button downloads Crow's local models, with no account and nothing to configure, and no document or question leaves your computer.</p>
+        <p>DeepSeek, Gemini, Claude or any model on <a href="https://openrouter.ai">OpenRouter</a>, through your own account: Crow pauses at your spending limit and continues where it stopped after a restart. Or choose <b>On this computer</b> (beta, in the files from GitHub): one button downloads Crow's local models, with no account and nothing to configure, and no document or question leaves your computer.</p>
       </article>
       <article class="tile tile-wide reveal" style="--c: var(--crow)">
         <div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/></svg></div>
@@ -742,7 +756,7 @@ crow mcp</pre>
     <div class="head reveal">
       <span class="eyebrow" style="--dot: var(--ok)">Download</span>
       <h2>Download Crow <span data-crow-version>1.0.1</span></h2>
-      <p>Released <span data-crow-date>14 November 2026</span>, for macOS, Windows and Linux. Crow is free; with local models nothing else is paid, and with <a href="https://openrouter.ai">OpenRouter</a> you pay it for the models Crow uses.</p>
+      <p>Released <span data-crow-date>14 November 2026</span>, for macOS, Windows and Linux; on a Mac with Apple silicon, Crow is also on the <a href="https://apps.apple.com/app/crow-llm-wiki/id6832580680">Mac App Store</a>. Crow is free; with local models nothing else is paid, and with <a href="https://openrouter.ai">OpenRouter</a> you pay it for the models Crow uses.</p>
     </div>
     <div class="dl-grid dl-table">
       <div class="dl-card reveal" data-os="mac">
@@ -750,6 +764,11 @@ crow mcp</pre>
           <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.56c-.02-2.24 1.83-3.32 1.91-3.37-1.04-1.52-2.66-1.73-3.24-1.75-1.38-.14-2.69.81-3.39.81-.7 0-1.78-.79-2.93-.77-1.5.02-2.89.88-3.67 2.22-1.56 2.71-.4 6.73 1.12 8.93.74 1.08 1.63 2.29 2.79 2.25 1.12-.05 1.54-.72 2.9-.72 1.35 0 1.73.72 2.92.7 1.2-.02 1.97-1.1 2.71-2.18.85-1.25 1.2-2.46 1.22-2.52-.03-.01-2.33-.9-2.35-3.56ZM14.15 5.98c.62-.75 1.03-1.78.92-2.82-.89.04-1.97.59-2.6 1.34-.57.66-1.07 1.72-.94 2.73.99.08 2.01-.5 2.62-1.25Z"/></svg>
           <h3>macOS</h3><span class="mine">This computer</span>
         </div>
+        <div class="dl-store">
+          <a class="mas" href="https://apps.apple.com/app/crow-llm-wiki/id6832580680"><img src="assets/img/mac-app-store-badge.svg" width="187" height="48" loading="lazy" alt="Download on the Mac App Store"></a>
+          <p>Free, for a Mac with Apple silicon and macOS 12 or later; the App Store keeps it up to date. It works with models on OpenRouter: local models are only in the files below.</p>
+        </div>
+        <p class="dl-or">Or from GitHub</p>
         <a class="dl" href="https://github.com/crow-hq/crow-desktop/releases/download/v1.0.1/Crow_1.0.1_aarch64.dmg" data-dl="mac-arm">
           <span class="dl-text"><span class="dl-for">Apple silicon (M1 and later)</span><span class="dl-file" data-dl-file>Crow_1.0.1_aarch64.dmg</span></span>
           <span class="dl-size" data-dl-size>31 MB</span><span class="dl-ico"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></span>
@@ -796,11 +815,11 @@ crow mcp</pre>
       <a href="https://github.com/crow-hq/crow-desktop/releases/tag/v1.0.1" data-release-page>Every file of this version</a>
       <a href="https://github.com/crow-hq/crow-desktop/releases">Older versions</a>
       <a href="https://github.com/crow-hq/crow-desktop">crow-hq/crow-desktop on GitHub</a>
-      <span>Crow updates itself from these releases: Settings → About → Check for updates.</span>
+      <span>Crow from GitHub updates itself from these releases: Settings → About → Check for updates.</span>
     </div>
 
-    <h3 class="reveal" style="margin:64px 0 8px;font-size:24px;font-weight:450;letter-spacing:-0.015em">Install Crow (the builds are not signed yet)</h3>
-    <p class="reveal" style="margin-bottom:20px;color:var(--text-3);max-width:760px">Crow's installers are not signed with an Apple or Microsoft developer certificate yet, so macOS and Windows warn you the first time you open it. That is expected for an unsigned app; here is how to open it. You do this once.</p>
+    <h3 class="reveal" style="margin:64px 0 8px;font-size:24px;font-weight:450;letter-spacing:-0.015em">Install the files from GitHub (not signed yet)</h3>
+    <p class="reveal" style="margin-bottom:20px;color:var(--text-3);max-width:760px">Crow's installers on GitHub are not signed with an Apple or Microsoft developer certificate yet, so macOS and Windows warn you the first time you open it. That is expected for an unsigned app; here is how to open it. You do this once. Crow from the Mac App Store installs and opens like any other app.</p>
     <details class="acc reveal" id="install-mac">
       <summary>macOS <small>"Crow" Not Opened</small></summary>
       <div class="acc-body">
@@ -845,7 +864,7 @@ crow mcp</pre>
     <h3 class="reveal" style="margin:64px 0 20px;font-size:24px;font-weight:450;letter-spacing:-0.015em">Start</h3>
     <ol class="steps">
       <li class="reveal"><b>Pick the folders Crow should read,</b> or single files.</li>
-      <li class="reveal">Press <b>Connect</b>: <a href="https://openrouter.ai">OpenRouter</a> opens in your browser. Sign in (or make an account), press <b>Authorize</b>, and Crow gets a key of its own on your account, which you can give a credit limit or an expiry. Or choose <b>On this computer</b> (beta): one button downloads Crow's local models, and nothing is paid.</li>
+      <li class="reveal">Press <b>Connect</b>: <a href="https://openrouter.ai">OpenRouter</a> opens in your browser. Sign in (or make an account), press <b>Authorize</b>, and Crow gets a key of its own on your account, which you can give a credit limit or an expiry. Or, in the files from GitHub, choose <b>On this computer</b> (beta): one button downloads Crow's local models, and nothing is paid.</li>
       <li class="reveal"><b>Choose a model, check the cost, and start.</b> You can chat with the wiki while it grows.</li>
     </ol>
     <p class="fine reveal" style="margin-top:14px">Already have an OpenRouter key? Crow also reads <code>OPENROUTER_API_KEY</code> from the environment, or from a <code>.env</code> file.</p>
@@ -1123,11 +1142,12 @@ print(answer.text, answer.citations)</pre>
       <details class="acc reveal"><summary>How do I chat with thousands of PDFs and documents on my computer?</summary><div class="acc-body"><p>Install Crow, tick the folders that hold them, and start: Crow files them into the wiki, oldest first, and you can ask questions while it works. Each answer names the notes it used, so you can open them and check.</p></div></details>
       <details class="acc reveal"><summary>Can I use it with Obsidian?</summary><div class="acc-body"><p>Yes. The wiki is a folder of Markdown files with relative links and an <code>index.md</code> in every folder, so Obsidian opens it as a vault, graph view included. Settings → Library → <b>Show in Finder/Explorer</b> shows where it is. Crow doesn't need Obsidian.</p></div></details>
       <details class="acc reveal"><summary>Does Crow change, move or upload my files?</summary><div class="acc-body"><p>It never changes or moves them: Crow reads the folders you choose and keeps a copy of each document's text inside the wiki. Deleting a note, or resetting Crow, never touches your documents. To file a document, its text goes to the model you chose through OpenRouter, or to no one with local models (see Privacy, under <a href="#download">Download</a>).</p></div></details>
-      <details class="acc reveal"><summary>Which AI models can I use? Can I run it offline or with Ollama?</summary><div class="acc-body"><p>On OpenRouter: DeepSeek V4.1 Flash (the default since Crow 1.0.1), Gemini 3.8 Flash, Claude Sonnet 5.5, or any other model, under Advanced settings; a small classifier model, Jev, decides where each document goes.</p><p>Offline, since Crow 1.0: choose <b>On this computer</b> on the Connect screen. One button downloads Crow's local model package (Ollama and three small open models: LFM3 1.7B, Tev1 0.8B and EmbeddingGemma 2; 2.6 to 4 GB depending on the system) into Crow's own folder; you install and configure nothing, and a copy of Ollama you already run is left alone. After the download Crow needs no internet connection, no account and no payment. It runs on any Mac, Windows or Linux computer: fast on Apple silicon or with a graphics card, slower on the processor alone. Local models are in beta: the notes are plainer than a cloud model's, so Crow first asks a few questions and creates the wiki's first folders from your answers.</p></div></details>
+      <details class="acc reveal"><summary>Which AI models can I use? Can I run it offline or with Ollama?</summary><div class="acc-body"><p>On OpenRouter: DeepSeek V4.1 Flash (the default since Crow 1.0.1), Gemini 3.8 Flash, Claude Sonnet 5.5, or any other model, under Advanced settings; a small classifier model, Jev, decides where each document goes.</p><p>Offline, since Crow 1.0: choose <b>On this computer</b> on the Connect screen. One button downloads Crow's local model package (Ollama and three small open models: LFM3 1.7B, Tev1 0.8B and EmbeddingGemma 2; 2.6 to 4 GB depending on the system) into Crow's own folder; you install and configure nothing, and a copy of Ollama you already run is left alone. After the download Crow needs no internet connection, no account and no payment. It runs on any Mac, Windows or Linux computer: fast on Apple silicon or with a graphics card, slower on the processor alone. Local models are in beta: the notes are plainer than a cloud model's, so Crow first asks a few questions and creates the wiki's first folders from your answers. They are in the files from GitHub, not in the Mac App Store version.</p></div></details>
       <details class="acc reveal"><summary>Can my AI agents use the wiki as memory?</summary><div class="acc-body"><p>Yes: <b>Connect AI apps</b>, in Crow's sidebar, connects Claude, Claude Code, ChatGPT and Codex in one click each (see <a href="#ai-apps">AI apps</a>). Any other MCP client (Cursor, VS Code…) can run the same local (stdio) server: Crow's own executable with the argument <code>mcp</code>. The wiki is also plain Markdown with an index in every folder, so an agent that reads files can use it directly.</p></div></details>
       <details class="acc reveal"><summary>How is Crow different from NotebookLM?</summary><div class="acc-body"><p>NotebookLM works on the sources you upload to it, notebook by notebook, in Google's cloud. Crow finds the documents on your computer by itself and writes one wiki of Markdown files that stays on your computer, which you can read, edit and keep, with the models you choose through OpenRouter, or with local models and no cloud at all.</p></div></details>
       <details class="acc reveal"><summary>What is Jev?</summary><div class="acc-body"><p>A typed classifier by TypeSafe AI. Given a text, it answers typed questions (pick one of these options; is this statement true?) with probabilities instead of prose. CROW asks it every filing and retrieval decision and keeps the LLM for writing. CROW does not depend on it: any classifier that returns those probabilities can take its place. The authors have no ties to TypeSafe AI.</p></div></details>
-      <details class="acc reveal"><summary>Why does my Mac or PC say Crow can't be verified?</summary><div class="acc-body"><p>Because Crow's installers are not signed with a paid Apple or Microsoft developer certificate yet. The warning is expected; <a href="#install-mac">Install Crow</a> shows how to open it.</p></div></details>
+      <details class="acc reveal"><summary>Is Crow on the Mac App Store?</summary><div class="acc-body"><p>Yes: <a href="https://apps.apple.com/app/crow-llm-wiki/id6832580680">Crow: LLM Wiki</a>, free, for a Mac with Apple silicon (M1 or later) and macOS 12 or later. The App Store keeps it up to date. That version works with models on OpenRouter; for local models, or on an Intel Mac, use the <code>.dmg</code> files from GitHub, under <a href="#download">Download</a>.</p></div></details>
+      <details class="acc reveal"><summary>Why does my Mac or PC say Crow can't be verified?</summary><div class="acc-body"><p>Because Crow's installers on GitHub are not signed with a paid Apple or Microsoft developer certificate yet. The warning is expected; <a href="#install-mac">Install Crow</a> shows how to open it. Crow from the Mac App Store opens without it.</p></div></details>
       <details class="acc reveal"><summary>Why AGPL?</summary><div class="acc-body"><p>The AGPL keeps the code and every change to it open, also when it runs as a service. It is free to use, study, change and share, including for your own business; if you offer a modified version to others, over a network too, you share its source under the same licence. For llm-wiki-v2, commercial licences without that obligation are available from the authors: open an issue to ask.</p></div></details>
       <details class="acc reveal"><summary>Something wrong?</summary><div class="acc-body"><ul><li><b>Logs:</b> Settings → About → <b>Open logs</b>.</li><li><b>The wiki itself:</b> Settings → Library → <b>Show in Finder/Explorer</b>, or right-click the brain's empty space.</li><li><b>Start over:</b> Settings → Library → <b>Reset Crow…</b> erases the wiki, the chats and the settings. Your documents stay where they are.</li><li><b>Bugs and ideas:</b> <a href="https://github.com/crow-hq/crow-desktop/issues">issues</a>.</li></ul></div></details>
     </div>
@@ -1142,13 +1162,15 @@ print(answer.text, answer.citations)</pre>
       <img class="crow-mark" src="assets/img/crow-mark.png" width="76" height="54" alt="">
       <h2>Turn your messy documents into knowledge your AI agents can use.</h2>
       <div class="hero-cta">
-        <a class="btn btn-cta btn-lg" href="https://github.com/crow-hq/crow-desktop/releases/download/v1.0.1/Crow_1.0.1_aarch64.dmg" data-dl="mac-arm" data-dl-primary>
+        <a class="mas" href="https://apps.apple.com/app/crow-llm-wiki/id6832580680" data-store><img src="assets/img/mac-app-store-badge.svg" width="219" height="56" loading="lazy" alt="Download on the Mac App Store"></a>
+        <a class="btn btn-cta btn-lg" href="https://github.com/crow-hq/crow-desktop/releases/download/v1.0.1/Crow_1.0.1_aarch64.dmg" data-dl="mac-arm" data-dl-primary data-direct hidden>
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="m7 10 5 5 5-5"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/></svg>
           <span data-dl-label>Download for macOS</span>
         </a>
         <a class="btn btn-outline" href="https://github.com/crow-hq/llm-wiki-v2">Star llm-wiki-v2</a>
       </div>
-      <p class="dl-note"><span data-dl-note>Apple silicon</span> · <a href="#download">every system</a></p>
+      <p class="dl-note" data-store>Free, for Macs with Apple silicon · <a href="#download">every system</a></p>
+      <p class="dl-note" data-direct hidden><span data-dl-note>Apple silicon</span> · <a href="#download">every system</a></p>
     </div>
   </div>
 </section>
@@ -1166,6 +1188,7 @@ print(answer.text, answer.citations)</pre>
         <h2 class="footer-h">Crow</h2>
         <ul>
           <li><a href="#download">Download</a></li>
+          <li><a href="https://apps.apple.com/app/crow-llm-wiki/id6832580680">Mac App Store</a></li>
           <li><a href="https://github.com/crow-hq/crow-desktop/releases">Releases</a></li>
           <li><a href="#install-mac">Install help</a></li>
           <li><a href="https://github.com/crow-hq/crow-desktop">crow-hq/crow-desktop</a></li>
@@ -1211,6 +1234,7 @@ print(answer.text, answer.citations)</pre>
       <span>© 2026 Federico Cesarini, Marco Sassarini</span>
       <span>This site's brain is drawn by Crow's own code. <a href="https://github.com/fed3c3sa/crow-website">Source of this site</a></span>
     </div>
+    <p class="footer-legal">Apple, the Apple logo and Mac are trademarks of Apple Inc., registered in the U.S. and other countries. Mac App Store is a service mark of Apple Inc.</p>
   </div>
 </footer>
 </body>

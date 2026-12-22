@@ -2,7 +2,7 @@
 
 > Crow is a free, open-source desktop app (macOS, Windows, Linux) that turns the documents on your computer into an LLM wiki you can chat with: Markdown notes filed by topic and linked to each other, answers that cite the notes they used, and a memory that Claude, Claude Code, ChatGPT and Codex can use through MCP. It runs the CROW architecture of the open-source llm-wiki-v2 engine (Python package llmwiki2). By Federico Cesarini and Marco Sassarini.
 
-- Crow works with any model on OpenRouter, through the user's own account, or, since Crow 1.0 (beta), with local models that run on the user's computer: one button downloads them, and after that Crow works offline, with no account and no payment. Crow itself is free (GNU AGPL v3.0 or later). The app speaks English and Italian.
+- Crow works with any model on OpenRouter, through the user's own account, or, since Crow 1.0 (beta, in the installers from GitHub), with local models that run on the user's computer: one button downloads them, and after that Crow works offline, with no account and no payment. Crow itself is free (GNU AGPL v3.0 or later). The app speaks English and Italian.
 - CROW (Classifier-Routed Organization of LLM Wikis): a small typed classifier takes the filing and retrieval decisions (since llmwiki2 1.0.0, a question's notes come from the wiki's search and the classifier reorders them); the LLM writes the notes and answers, lays out the folders, and decides when the classifier fails. In the CROW paper's benchmark of 525 documents: right note read 89% vs 62% for the same pipeline with an LLM taking every decision, 2.1x faster ingest, 68% fewer LLM tokens (the authors' own measurements, on a private corpus).
 - The wiki is plain Markdown in a format derived from Google's Open Knowledge Format; Obsidian opens it as a vault.
 - Crow is not affiliated with CrowLLM (crowllm.com), an AI API gateway with a similar name. llm-wiki-v2 (crow-hq) is also a different project from the "LLM Wiki v2" gist by rohitg00.
@@ -16,6 +16,7 @@
 
 ## Crow, the desktop app
 
+- [Crow on the Mac App Store](https://apps.apple.com/app/crow-llm-wiki/id6832580680): "Crow: LLM Wiki", free, for a Mac with Apple silicon (M1 or later) and macOS 12 or later; the App Store keeps it up to date. It works with models on OpenRouter; local models are only in the installers from GitHub
 - [Download Crow (latest release)](https://github.com/crow-hq/crow-desktop/releases/latest): Crow 1.0.1 (2026-11-14), installers for macOS (Apple silicon, Intel), Windows (.exe, .msi) and Linux (AppImage, .deb, .rpm)
 - [crow-hq/crow-desktop](https://github.com/crow-hq/crow-desktop): README with install help, FAQ, privacy and costs
 

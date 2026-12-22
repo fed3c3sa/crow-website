@@ -19,7 +19,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://crowllmwiki.com"
-HOME_MODIFIED = "2026-12-01"  # bump when the homepage changes
+MAC_APP_STORE = "https://apps.apple.com/app/crow-llm-wiki/id6832580680"  # no country: Apple opens the visitor's own store
+HOME_MODIFIED = "2026-12-22"  # bump when the homepage changes
 OTHER_PAGES = {"/privacy/": "2026-11-14"}
 
 PEOPLE = {
@@ -80,9 +81,10 @@ ENTITIES = {
         "license": "https://www.gnu.org/licenses/agpl-3.0.html",
         "isAccessibleForFree": True,
         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-        "downloadUrl": "https://github.com/crow-hq/crow-desktop/releases/latest",
+        # The Mac App Store's "Crow: LLM Wiki" (Apple silicon, macOS 12 or later) and every installer on GitHub.
+        "downloadUrl": [MAC_APP_STORE, "https://github.com/crow-hq/crow-desktop/releases/latest"],
         "codeRepository": "https://github.com/crow-hq/crow-desktop",
-        "sameAs": ["https://github.com/crow-hq/crow-desktop"],
+        "sameAs": ["https://github.com/crow-hq/crow-desktop", "https://apps.apple.com/us/app/crow-llm-wiki/id6832580680"],
         "image": f"{SITE}/assets/img/og.jpg",
         "author": AUTHORS,
         "publisher": {"@id": f"{SITE}/#org"},
@@ -408,10 +410,12 @@ def build_page(src: Path, header: str, footer: str) -> tuple[str, str, dict]:
         <img class="crow-mark" src="/assets/img/crow-mark.png" width="76" height="54" alt="">
         <h2>Turn the documents on your computer into an LLM wiki you can chat with.</h2>
         <div class="hero-cta">
-          <a class="btn btn-cta btn-lg" href="/#download">Download Crow, free</a>
+          <a class="mas" href="{MAC_APP_STORE}" data-store><img src="/assets/img/mac-app-store-badge.svg" width="219" height="56" loading="lazy" alt="Download on the Mac App Store"></a>
+          <a class="btn btn-cta btn-lg" href="/#download" data-direct hidden>Download Crow, free</a>
           <a class="btn btn-outline" href="https://github.com/crow-hq/llm-wiki-v2">Star llm-wiki-v2</a>
         </div>
-        <p class="dl-note">macOS, Windows and Linux · open source</p>
+        <p class="dl-note" data-store>Free, for Macs with Apple silicon · <a href="/#download">every system</a></p>
+        <p class="dl-note" data-direct hidden>macOS, Windows and Linux · open source</p>
       </div>
     </div>
   </section>

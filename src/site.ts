@@ -1,6 +1,6 @@
 // Copyright 2026 Federico Cesarini, Marco Sassarini. SPDX-License-Identifier: AGPL-3.0-or-later
 // The page around the brain: the Welcome field of soft lights behind the hero, the download buttons for this
-// computer, the latest release from GitHub, copy buttons, the videos that play while on screen, the nav.
+// computer (the Mac App Store or a file from GitHub), the latest release from GitHub, copy buttons, the videos that play while on screen, the nav.
 import { glows, links } from "./hero/ambient";
 import { paintAmbient, spritesFor, type SpriteOf } from "./hero/paintAmbient";
 import { palette } from "./hero/palette";
@@ -189,6 +189,11 @@ async function latestRelease() {
 
 async function downloads() {
   const kind = await detect();
+  // Crow on the Mac App Store needs a Mac with Apple silicon: there, and where the system is unknown (a phone), its
+  // badge leads, as the page is written; on an Intel Mac, Windows or Linux the file for this computer does.
+  const store = kind === null || kind === "mac-arm";
+  document.querySelectorAll<HTMLElement>("[data-store]").forEach((n) => (n.hidden = !store));
+  document.querySelectorAll<HTMLElement>("[data-direct]").forEach((n) => (n.hidden = store));
   const primary = document.querySelectorAll<HTMLAnchorElement>("[data-dl-primary]");
   if (kind) {
     const source = document.querySelector<HTMLAnchorElement>(`.dl-table [data-dl="${kind}"]`);

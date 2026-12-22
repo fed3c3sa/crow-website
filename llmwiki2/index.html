@@ -20,7 +20,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="article:published_time" content="2026-11-11">
-<meta property="article:modified_time" content="2026-11-25">
+<meta property="article:modified_time" content="2026-12-22">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:creator" content="@fed3c3sa">
 <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -146,10 +146,14 @@
         "price": "0",
         "priceCurrency": "USD"
       },
-      "downloadUrl": "https://github.com/crow-hq/crow-desktop/releases/latest",
+      "downloadUrl": [
+        "https://apps.apple.com/app/crow-llm-wiki/id6832580680",
+        "https://github.com/crow-hq/crow-desktop/releases/latest"
+      ],
       "codeRepository": "https://github.com/crow-hq/crow-desktop",
       "sameAs": [
-        "https://github.com/crow-hq/crow-desktop"
+        "https://github.com/crow-hq/crow-desktop",
+        "https://apps.apple.com/us/app/crow-llm-wiki/id6832580680"
       ],
       "image": "https://crowllmwiki.com/assets/img/og.jpg",
       "author": [
@@ -178,7 +182,7 @@
       },
       "inLanguage": "en",
       "datePublished": "2026-11-11",
-      "dateModified": "2026-11-25",
+      "dateModified": "2026-12-22",
       "primaryImageOfPage": "https://crowllmwiki.com/assets/img/figures/llmwiki2-note-page.webp",
       "about": {
         "@id": "https://crowllmwiki.com/#llm-wiki-v2"
@@ -300,7 +304,7 @@
       <span class="eyebrow" style="--dot: var(--crow)">Engine</span>
       <h1>llmwiki2 (llm-wiki-v2): the open-source LLM wiki engine for Python</h1>
       <p class="lede">A Python library, a command line, a web page and an MCP memory that file your documents into a wiki of linked Markdown notes and answer your questions with citations. Version 1.0.5 came out on 17 November 2026; 1.0.0, on 10 November, was the first stable release.</p>
-      <p class="byline">By <a href="https://www.federicocesarini.com/">Federico Cesarini</a> and <a href="https://github.com/sassarini-marco">Marco Sassarini</a> · Updated <time datetime="2026-11-25">25 November 2026</time></p>
+      <p class="byline">By <a href="https://www.federicocesarini.com/">Federico Cesarini</a> and <a href="https://github.com/sassarini-marco">Marco Sassarini</a> · Updated <time datetime="2026-12-22">22 December 2026</time></p>
       <div class="article-body">
 <p>llmwiki2 is an open-source Python library, command line, web page and MCP memory that files your documents into a wiki of linked Markdown notes and answers questions citing the notes it used. It is the engine of the <a href="/">Crow</a> desktop app, published from the <a href="https://github.com/crow-hq/llm-wiki-v2">crow-hq/llm-wiki-v2</a> repository, by Federico Cesarini and Marco Sassarini.</p>
 
@@ -458,7 +462,7 @@ codex mcp add llm-wiki --url http://127.0.0.1:8000/mcp                          
 <p>The gist adds ideas such as confidence scores that fade over time, a knowledge graph and hybrid search.</p>
 
 <h2>llmwiki2 and Crow</h2>
-<p>Crow is llmwiki2 as a desktop app for macOS, Windows and Linux, for people who would rather not use a terminal: it finds your documents by itself and works with any model on OpenRouter, or, in beta, with local models on your computer: one button downloads them, with nothing to install. <a href="/#download">Download Crow</a>, or read <a href="/llm-wiki/">what an LLM wiki is</a>.</p>
+<p>Crow is llmwiki2 as a desktop app for macOS, Windows and Linux, for people who would rather not use a terminal: it finds your documents by itself and works with any model on OpenRouter, or, in beta, with local models on your computer: one button downloads them, with nothing to install. <a href="/#download">Download Crow</a> (on a Mac with Apple silicon, also from the <a href="https://apps.apple.com/app/crow-llm-wiki/id6832580680">Mac App Store</a>, without the local models), or read <a href="/llm-wiki/">what an LLM wiki is</a>.</p>
       </div>
       <section class="article-faq" aria-labelledby="faq-h">
         <h2 id="faq-h">Questions</h2>
@@ -486,10 +490,12 @@ codex mcp add llm-wiki --url http://127.0.0.1:8000/mcp                          
         <img class="crow-mark" src="/assets/img/crow-mark.png" width="76" height="54" alt="">
         <h2>Turn the documents on your computer into an LLM wiki you can chat with.</h2>
         <div class="hero-cta">
-          <a class="btn btn-cta btn-lg" href="/#download">Download Crow, free</a>
+          <a class="mas" href="https://apps.apple.com/app/crow-llm-wiki/id6832580680" data-store><img src="/assets/img/mac-app-store-badge.svg" width="219" height="56" loading="lazy" alt="Download on the Mac App Store"></a>
+          <a class="btn btn-cta btn-lg" href="/#download" data-direct hidden>Download Crow, free</a>
           <a class="btn btn-outline" href="https://github.com/crow-hq/llm-wiki-v2">Star llm-wiki-v2</a>
         </div>
-        <p class="dl-note">macOS, Windows and Linux · open source</p>
+        <p class="dl-note" data-store>Free, for Macs with Apple silicon · <a href="/#download">every system</a></p>
+        <p class="dl-note" data-direct hidden>macOS, Windows and Linux · open source</p>
       </div>
     </div>
   </section>
@@ -506,6 +512,7 @@ codex mcp add llm-wiki --url http://127.0.0.1:8000/mcp                          
         <h2 class="footer-h">Crow</h2>
         <ul>
           <li><a href="/#download">Download</a></li>
+          <li><a href="https://apps.apple.com/app/crow-llm-wiki/id6832580680">Mac App Store</a></li>
           <li><a href="https://github.com/crow-hq/crow-desktop/releases">Releases</a></li>
           <li><a href="/#install-mac">Install help</a></li>
           <li><a href="https://github.com/crow-hq/crow-desktop">crow-hq/crow-desktop</a></li>
@@ -551,6 +558,7 @@ codex mcp add llm-wiki --url http://127.0.0.1:8000/mcp                          
       <span>© 2026 Federico Cesarini, Marco Sassarini</span>
       <span>This site's brain is drawn by Crow's own code. <a href="https://github.com/fed3c3sa/crow-website">Source of this site</a></span>
     </div>
+    <p class="footer-legal">Apple, the Apple logo and Mac are trademarks of Apple Inc., registered in the U.S. and other countries. Mac App Store is a service mark of Apple Inc.</p>
   </div>
 </footer>
 </body>
